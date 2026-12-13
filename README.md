@@ -7,6 +7,7 @@ A C++ console application that decides which hospital an emergency patient shoul
 - Hash table stores hospital data (ICU beds, specialists)
 - Binary search tree stores and searches patient records
 
-The full C++ source code is in the appendix of the project synopsis PDF in this repository.
+Source code: Hospital_Emergency_Routing_System.cpp
+
 
 Compile: `g++ -std=c++17 Hospital_Emergency_Routing_System.cpp -o hospital_system`
